@@ -1,5 +1,5 @@
 {% set name = "msal" %}
-{% set version = "1.39.0" %}
+{% set version = "1.40.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6ab7de335e6d7f5717e2c7e1dbf86e4dda2f6acf3c56773b78dc53ebc6395b5f
+  sha256: 333d1bd95a4cf81034b187b96077db46d7e501a2e4eb3ccad10e3d842ea92b8b
 
 build:
   noarch: python
